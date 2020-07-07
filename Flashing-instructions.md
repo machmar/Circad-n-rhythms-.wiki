@@ -41,7 +41,7 @@ You will see stuff happening in the bottom part of the window. Wait Until you se
 
 ![](https://imgur.com/8GtU65D.png)
 
-If your LEDs do strange stuff (e.g. Blinking, white, dark and red), read more carefully step 6).
+If your LEDs do strange stuff (e.g. Blinking, white, dark and red), read more carefully step 6.
 
 ![Credit to Frank Ress](https://imgur.com/hV60SnZ.png)
  
