@@ -41,8 +41,6 @@ You will see stuff happening in the bottom part of the window. Wait Until you se
 
 ![](https://imgur.com/8GtU65D.png)
 
-![This is what your module should be doing](https://imgur.com/yxTaf6K.png)
-
 If your LEDs do strange stuff (e.g. Blinking, white, dark and red), read more carefully step 6).
 
 ![Credit to Frank Ress](https://imgur.com/hV60SnZ.png)
