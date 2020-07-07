@@ -37,9 +37,15 @@ In Arduino IDE, press the key combination “Ctrl + U I” (does not always work
 
 ![](https://imgur.com/wFC3WBT.png)
 	 
-You will see stuff happening in the bottom part of the window. Wait Until you see “avrdude done. Thank you.” After that, your module has successfully flashed. If your LEDs do strange stuff (e.g. Blinking, white, dark and red), read more carefully step 6).
+You will see stuff happening in the bottom part of the window. Wait Until you see “avrdude done. Thank you.” After that, your module has successfully flashed. 
 
 ![](https://imgur.com/8GtU65D.png)
+
+![This is what your module should be doing](https://imgur.com/yxTaf6K.png)
+
+If your LEDs do strange stuff (e.g. Blinking, white, dark and red), read more carefully step 6).
+
+![Credit to Frank Ress](https://imgur.com/hV60SnZ.png)
  
 ## Step 9: Done
 NULL
