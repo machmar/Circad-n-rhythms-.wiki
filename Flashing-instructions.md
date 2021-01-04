@@ -33,7 +33,7 @@ In Arduino IDE, on the top bar, click on “Tools”, go down to “Port:” and
 ![](https://raw.githubusercontent.com/machmar/Circad-n-rhythms-/master/wiki%20files/flashing/select%20port.png)
  
 ## Step 8: Uploading
-In Arduino IDE, press the key combination “Ctrl + U I” (does not always work) or click on “Sketch” and “Upload”.
+In Arduino IDE, press the key combination “Ctrl + U” (does not always work) or click on “Sketch” and “Upload”.
 
 ![](https://raw.githubusercontent.com/machmar/Circad-n-rhythms-/master/wiki%20files/flashing/upload.png)
 	 
@@ -41,9 +41,10 @@ You will see stuff happening in the bottom part of the window. Wait Until you se
 
 ![](https://raw.githubusercontent.com/machmar/Circad-n-rhythms-/master/wiki%20files/flashing/confirmation.png)
 
+And your module should do this:
+
+![the module booting](https://raw.githubusercontent.com/machmar/Circad-n-rhythms-/master/wiki%20files/flashing/boot.gif)
+
 If your LEDs do strange stuff (e.g. Blinking, white, dark and red), read more carefully step 6.
 
 ![Credit to Frank Ress](https://raw.githubusercontent.com/machmar/Circad-n-rhythms-/master/wiki%20files/flashing/wrong%20speed.jpg)
- 
-## Step 9: Done
-NULL
